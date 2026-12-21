@@ -106,7 +106,7 @@ services:
     restart: always
 
   cli2rest-rnapuzzler:
-    image: "ghcr.io/tzok/cli2rest-rnapuzzler:base-877f12bf3930_vienna-2.8.0-1_svgcleaner-0.9.5"
+    image: "ghcr.io/tzok/cli2rest-rnapuzzler:base-d77308304a6d_vienna-2.8.0-1_svgcleaner-0.9.5"
     deploy:
       replicas: 1
     restart: always
